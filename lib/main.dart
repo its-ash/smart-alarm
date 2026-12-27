@@ -25,7 +25,7 @@ class UthApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return UiApp(title: 'Uth', home: HomeScreen(store: store));
+    return UiApp(title: 'Awake', home: HomeScreen(store: store));
   }
 }
 
@@ -36,6 +36,6 @@ class UthRingApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return UiApp(title: 'Uth', home: RingScreen(platform: platform));
+    return UiApp(title: 'Awake', home: RingScreen(platform: platform));
   }
 }

@@ -1,8 +1,8 @@
-# Uth
+# Awake
 
 An alarm clock you cannot switch off half asleep. Solve math, shake, scan a code or retype a sentence.
 
-**[Website](https://uth.itsash.in)** · **[Download APK](https://github.com/its-ash/uth/releases/latest/download/uth.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://awake.itsash.in)** · **[Download APK](https://github.com/its-ash/awake/releases/latest/download/awake.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -19,12 +19,12 @@ An alarm clock you cannot switch off half asleep. Solve math, shake, scan a code
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Uth from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/uth/releases/latest/download/uth.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Awake from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/awake/releases/latest/download/awake.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) or later. Allow notifications when Android asks. On Android 14 and later also allow
 full-screen alerts so the ring screen opens over the lock screen (Settings shows the state of each permission).
-Some phone makers kill background apps: if an alarm is late, exclude Uth from battery optimization.
+Some phone makers kill background apps: if an alarm is late, exclude Awake from battery optimization.
 
 ## Develop
 
@@ -42,7 +42,7 @@ make deploy        # bump version, build, tag, push, GitHub release (see store.m
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `uth.apk`. Ash Store and the website pick up the new
+a GitHub release with `awake.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

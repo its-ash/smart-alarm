@@ -1,4 +1,4 @@
-# Uth (package: uth / com.itsash.uth)
+# Awake (package: uth / com.itsash.uth)
 
 Offline alarm clock with a dismiss challenge. Flutter is the UI (alarm list, editor, settings, ring
 screen); Kotlin owns the data and everything that must work with the app closed.
@@ -65,8 +65,8 @@ screen); Kotlin owns the data and everything that must work with the app closed.
 
 ## Release (Ash Store)
 
-- `store.json` (id `uth`, repo its-ash/uth), `store.mk`, `index.html` + `CNAME` (`uth.itsash.in`). See
+- `store.json` (id `uth`, repo its-ash/awake), `store.mk`, `index.html` + `CNAME` (`awake.itsash.in`). See
   `../ash-store/store-kit/STORE.md`.
-- `make deploy` = bump version -> build -> commit, tag `vX.Y.Z`, push -> GitHub release with `uth.apk`. Never create
+- `make deploy` = bump version -> build -> commit, tag `vX.Y.Z`, push -> GitHub release with `awake.apk`. Never create
   releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run `make store-sync` at the workspace root.

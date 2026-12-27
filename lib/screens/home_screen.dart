@@ -62,7 +62,7 @@ class _HomeScreenState extends State<HomeScreen> {
         final next = nextAlarm(store.alarms, _now);
         return UiScaffold(
           appBar: UiAppBar(
-            title: 'Uth',
+            title: 'Awake',
             actions: [
               UiIconButton(Icons.notifications_active_rounded, tooltip: 'Test alarm', onPressed: _testAlarm),
               UiIconButton(
