@@ -1,4 +1,4 @@
-STORE_ID := awake
+STORE_ID := smart-alarm
 
 .PHONY: run build clean test test-native
 
@@ -22,10 +22,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/uth.apk
+EXTRA_ASSETS := dist/uth.apk dist/awake.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/uth.apk
+	@mkdir -p dist && cp "$(APK)" dist/uth.apk && cp "$(APK)" dist/awake.apk
 
 include store.mk

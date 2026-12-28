@@ -75,7 +75,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ],
               ),
               const UiAppearanceSection(),
-              const UiUpdateSection(storeId: 'awake'),
+              const UiUpdateSection(storeId: 'smart-alarm'),
             ],
           );
         },
